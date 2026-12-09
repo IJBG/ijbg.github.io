@@ -25,21 +25,21 @@ short_bio: >-
     Welcome! This website is a work in progress. If you're curious about my CV or pdfs/pre-prints of my papers, please email me at ijbg (at) unc (dot) edu.
   </p>
 
-portrait_url: /assets/images/photos/main_portrait.jpeg
+portrait_url: /assets/images/photos/main_portrait.JPEG
 #(this caption is optional, comment it out to disable).
 #portrait_caption: >-
 #  Photo by Madelina Marquez 
 
 education:
 - name: University of North Carolina at Chapel Hill
-  logo: assets/images/badges/UNC_old_well.jpeg
+  logo: assets/images/badges/UNC_old_well.jpg
   position: >- 
     Ecology, Energy, & Environment Program <br/>
     Ph.D. Candidate <br/>
     Hurlbert Lab
   date: Aug. 2022 - present
 - name: Tufts University
-  logo: assets/images/badges/Tufts_blue.jpeg
+  logo: assets/images/badges/Tufts_blue.jpg
   position: B.S. in Biology, B.S. in Environmental Studies
   date: Sep. 2017 - May 2021
 
