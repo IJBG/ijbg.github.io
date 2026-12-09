@@ -15,7 +15,7 @@ authors:
   - Ivara J.B. Goulden
   - Bradley Saul
   - Haven R. Wiley
-  - Allen H. Hurlbert#
+  - Allen H. Hurlbert
 links:
   Paper: https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70538
   Supplemental Materials: https://esajournals.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fecy.70538&file=ecy70538-sup-0001-dataS1.zip

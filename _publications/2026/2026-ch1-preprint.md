@@ -12,7 +12,7 @@ abstract: >-
   We found that more species in the study area are in decline (56.7%) than are increasing (26.7%) or stable (16.7%). Local population change was positively related to regional trends, though local population change was generally more extreme. Above and beyond the influence of regional population trend, temperature niche position and habitat selectivity predicted which species ‘win’ and ‘lose’, with species at the warm edge of their temperature niches and habitat specialists both more likely to decline. 
 cover:          /assets/images/covers/ch1_cover.jpg
 authors:
-  - Ivara J.B. Goulden#
+  - Ivara J.B. Goulden
   - Casey Youngflesh
   - Allen H. Hurlbert
 links:
